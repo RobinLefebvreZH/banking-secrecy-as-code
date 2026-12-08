@@ -48,8 +48,8 @@ docs/                 architecture, legal basis, sources, open questions, pilot 
 Requires **Node.js 24.7 or later** (ML-KEM-768 in `node:crypto`; with nvm: `nvm install 24`), and [Foundry](https://getfoundry.sh/) for the contract.
 
 ```bash
-git clone https://github.com/RobinLefebvreZH/09-banking-secrecy-as-code.git
-cd 09-banking-secrecy-as-code
+git clone https://github.com/RobinLefebvreZH/banking-secrecy-as-code.git
+cd banking-secrecy-as-code
 git submodule update --init --depth 1
 npm ci
 npm test

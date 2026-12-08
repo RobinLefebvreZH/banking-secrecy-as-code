@@ -6,7 +6,7 @@
   "author": "Robin Lefebvre (https://github.com/RobinLefebvreZH)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/RobinLefebvreZH/09-banking-secrecy-as-code.git"
+    "url": "https://github.com/RobinLefebvreZH/banking-secrecy-as-code.git"
   },
   "type": "module",
   "private": true,
