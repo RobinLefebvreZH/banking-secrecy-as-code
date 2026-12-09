@@ -77,6 +77,8 @@ npm run ui
 
 Fill in `SEPOLIA_RPC_URL` in `.env` first (the same Alchemy URL as the other pilots). At startup, the interface asks for the keystore password once, checks that the account owns the anchor, and anchors each new record hash and log head. If an anchoring fails, nothing is lost: **anchor missing hashes** sends it again.
 
+The pilot's anchor is [0x2dcAe86D299A36EcAb4E775b85DF9f24B5CB21CF](https://sepolia.etherscan.io/address/0x2dcAe86D299A36EcAb4E775b85DF9f24B5CB21CF#code). Its source code is verified on Etherscan: the link opens the **Contract** tab, where the published source can be read and compared with this repository.
+
 ## Design decisions
 
 - **Split keys rather than threshold decryption.** Every record has its own key, so rebuilding one key opens one record and nothing else. Shamir's scheme is fifty years old and well studied, and Privy's library was audited twice. True threshold decryption (Zama threshold-fhe) would spare the authority from ever holding a key, but it is heavier, its audit status is unclear, and commercial use needs Zama's patent licence.
